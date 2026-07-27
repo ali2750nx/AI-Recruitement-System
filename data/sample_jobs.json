@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "title": "Software Engineer",
+    "company": "TechCorp",
+    "required_skills": ["python", "django", "sql", "git", "docker"],
+    "experience_years": 2,
+    "description": "Build backend APIs and maintain production systems."
+  },
+  {
+    "id": 2,
+    "title": "Data Scientist",
+    "company": "DataVision",
+    "required_skills": ["python", "machine learning", "pandas", "scikit-learn", "sql"],
+    "experience_years": 3,
+    "description": "Develop predictive models and data pipelines."
+  },
+  {
+    "id": 3,
+    "title": "Frontend Developer",
+    "company": "DesignHub",
+    "required_skills": ["javascript", "react", "html", "css", "typescript"],
+    "experience_years": 1,
+    "description": "Build modern responsive web interfaces."
+  },
+  {
+    "id": 4,
+    "title": "ML Engineer",
+    "company": "AI Solutions",
+    "required_skills": ["python", "pytorch", "deep learning", "docker", "aws"],
+    "experience_years": 3,
+    "description": "Train deploy and monitor ML models at scale."
+  }
+]

@@ -1,0 +1,38 @@
+skill,category
+python,programming
+java,programming
+javascript,programming
+typescript,programming
+c++,programming
+html,web
+css,web
+react,web
+angular,web
+vue,web
+node.js,web
+django,web
+flask,web
+fastapi,web
+machine learning,ml
+deep learning,ml
+data science,ml
+numpy,ml
+pandas,ml
+scikit-learn,ml
+tensorflow,ml
+pytorch,ml
+sql,database
+nosql,database
+postgresql,database
+mongodb,database
+aws,cloud
+azure,cloud
+gcp,cloud
+docker,devops
+kubernetes,devops
+git,devops
+linux,devops
+communication,soft
+leadership,soft
+teamwork,soft
+problem solving,soft
